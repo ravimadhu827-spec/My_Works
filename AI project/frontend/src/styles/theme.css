@@ -1,0 +1,85 @@
+/* CodeCoach AI Design System - Light and Dark Theme Variables */
+
+:root {
+  --font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', 'Consolas', 'Courier New', monospace;
+
+  /* Transitions */
+  --transition-fast: 0.15s ease;
+  --transition-normal: 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.4s ease;
+
+  /* Shared Accents */
+  --color-purple: #7C3AED;
+  --color-purple-hover: #6D28D9;
+  --color-purple-light: rgba(124, 58, 237, 0.1);
+  --color-blue: #2563EB;
+  --color-blue-hover: #1D4ED8;
+  --color-blue-light: rgba(37, 99, 235, 0.1);
+
+  --color-success: #10B981;
+  --color-success-bg: rgba(16, 185, 129, 0.1);
+  --color-warning: #F59E0B;
+  --color-warning-bg: rgba(245, 158, 11, 0.1);
+  --color-danger: #EF4444;
+  --color-danger-bg: rgba(239, 68, 68, 0.1);
+  --color-info: #06B6D4;
+}
+
+/* LIGHT THEME (Default) */
+[data-theme='light'], :root:not([data-theme='dark']) {
+  --bg-app: #F8F9FD;
+  --bg-sidebar: #FFFFFF;
+  --bg-card: #FFFFFF;
+  --bg-card-hover: #FAFAFF;
+  --bg-navbar: rgba(255, 255, 255, 0.85);
+  --bg-input: #FFFFFF;
+  --bg-input-focus: #FFFFFF;
+  --bg-badge: #EEF2FF;
+  --bg-code: #F1F5F9;
+
+  --text-primary: #0F172A;
+  --text-secondary: #64748B;
+  --text-muted: #94A3B8;
+  --text-inverse: #FFFFFF;
+
+  --border-subtle: #E2E8F0;
+  --border-focus: #7C3AED;
+  --border-card: #EAEFF7;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.06), 0 2px 4px -1px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.03);
+  --shadow-purple: 0 10px 25px -5px rgba(124, 58, 237, 0.25);
+
+  --monaco-theme: vs-light;
+}
+
+/* DARK THEME */
+[data-theme='dark'] {
+  --bg-app: #0B0F19;
+  --bg-sidebar: #111827;
+  --bg-card: #182234;
+  --bg-card-hover: #1F2C42;
+  --bg-navbar: rgba(17, 24, 39, 0.85);
+  --bg-input: #111827;
+  --bg-input-focus: #182234;
+  --bg-badge: #1E1B4B;
+  --bg-code: #0F172A;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #94A3B8;
+  --text-muted: #64748B;
+  --text-inverse: #0F172A;
+
+  --border-subtle: #243247;
+  --border-focus: #8B5CF6;
+  --border-card: #223048;
+
+  --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+  --shadow-purple: 0 10px 25px -5px rgba(124, 58, 237, 0.4);
+
+  --monaco-theme: vs-dark;
+}

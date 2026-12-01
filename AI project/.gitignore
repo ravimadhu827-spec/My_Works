@@ -1,0 +1,30 @@
+# Environment variables & local credentials
+*.env
+*.env.local
+application-local.properties
+application-local.yml
+
+# Maven
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+**/.flattened-pom.xml
+
+# Node & Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS
+.DS_Store
+Thumbs.db
